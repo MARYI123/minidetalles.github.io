@@ -1,0 +1,1 @@
+# minidetalles.github.io
